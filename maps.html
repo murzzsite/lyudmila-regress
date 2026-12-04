@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Карточки на картах: Людмила Ермакова · регрессолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500..700&family=Golos+Text:wght@400..700&display=swap" rel="stylesheet">
+<style>:root{--bg:#EEF1EF;--card:#F8FAF8;--ink:#15232B;--mut:#55666d;--line:#d3ddd8;--acc:#C93B25;--accd:#a32e1b;--soft:#F3D9D2;--ok:#17803d;--okbg:#e6f5ec}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Golos Text',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:720px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px}
+.brand{font:700 16px/1.2 Literata,Georgia,serif;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px}
+.wrap{max-width:720px;margin:0 auto;padding:26px 16px 56px}
+.kick{font-size:13px;font-weight:700;color:var(--accd);letter-spacing:.06em;text-transform:uppercase}
+h1{font:700 clamp(28px,7vw,42px)/1.12 Literata,Georgia,serif;margin:8px 0 14px;letter-spacing:-.01em;overflow-wrap:anywhere}
+h2{font:700 22px/1.25 Literata,Georgia,serif;margin:40px 0 12px}
+h3{font-size:17px;margin:0 0 6px;font-weight:700;line-height:1.3}
+p,li,.tx{overflow-wrap:anywhere}
+.lead{margin:0 0 10px;color:var(--ink)}
+.note{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+a{color:var(--accd)}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 4px}
+.toc a{font-size:13.5px;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.it{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.first{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:16px 0}
+.first b{display:block;font-size:13px;color:var(--accd);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.tx{white-space:pre-line;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0 0;font-size:15px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:8px;font-weight:500}
+.cp{margin-top:10px;min-height:44px;padding:9px 18px;border-radius:12px;border:1px solid var(--acc);background:var(--card);color:var(--accd);font:600 15px 'Golos Text',system-ui,sans-serif;cursor:pointer}
+.cp:hover{background:var(--soft)}.cp.ok{background:var(--okbg);border-color:#9fd3b2;color:var(--ok)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 42px;margin:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--accd);font-weight:800;display:grid;place-items:center;font-size:14px}
+.chk{list-style:none;padding:0;margin:0}.chk li{position:relative;padding-left:26px;margin-bottom:8px}
+.chk li:before{content:"";position:absolute;left:2px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--soft);border:2px solid var(--acc)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td{padding:9px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:last-child{text-align:right;font-weight:700;padding-left:12px;width:42%}
+.tip{background:var(--soft);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:14.5px}
+.foot{margin-top:40px;color:var(--mut);font-size:14px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+</style></head><body>
+<header class="top"><div class="bar"><div class="brand">Людмила Ермакова · регрессолог</div><a href="https://murzzsite.github.io/lyudmila-regress/">На сайт</a></div></header><main class="wrap">
+<div class="kick">Яндекс Карты · 2ГИС · Google</div><h1>Карточки на картах</h1>
+<p class="lead">Пошаговая инструкция и готовые тексты для бесплатных карточек в Яндексе и Google. Всё оформление займёт 15-20 минут: открываете площадку и копируете тексты кнопками.</p>
+<nav class="toc"><a href="#how">Инструкция</a><a href="#name">Название и рубрики</a><a href="#desc">Описание</a><a href="#price">Услуги и цены</a><a href="#posts">Публикации</a><a href="#reviews">Ответы на отзывы</a><a href="#photo">Фото</a></nav>
+<div class="first"><b>Зачем</b>Люди ищут «регрессолог», «регрессивная гипнотерапия» и «гипнотерапевт онлайн» прямо в Яндексе. Карточка бесплатная: в ней видны ваш метод, цены, отзывы и ссылка на сайт.</div>
+<section id="how"><h2>Инструкция</h2>
+<div class="it"><h3>Яндекс Карты (через Яндекс Бизнес)</h3><ol class="steps"><li>Откройте <a href="https://business.yandex.ru" target="_blank" rel="noopener">business.yandex.ru</a> и нажмите «Добавить организацию». Если карточка у вас уже есть, откройте её и обновите тексты по этой странице.</li><li>Вставьте название и выберите рубрики из блока ниже.</li><li>Адрес. Вы работаете онлайн, поэтому в шаге с адресом выберите вариант без места приёма клиентов (работа онлайн или на выезде) и укажите регионы: вся Россия (работа онлайн). Такая карточка показывается в поиске Яндекса и в Яндекс Услугах, без точки на карте. Домашний адрес указывать не нужно.</li><li>Телефон: впишите ваш номер. Он нужен для подтверждения карточки, показывать его клиентам не обязательно, если удобнее переписка в Telegram.</li><li>Часы работы: впишите часы, когда вы отвечаете на сообщения и проводите консультации.</li><li>Сайт и соцсети: сайт <a href="https://murzzsite.github.io/lyudmila-regress/">https://murzzsite.github.io/lyudmila-regress/</a>, Telegram t.me/lyudmila_regresolog, канал t.me/ermakova_million, ВКонтакте vk.ru/luda_gipnoz, YouTube @regressolog_praktik.</li><li>Вставьте полное описание, добавьте услуги с ценами, загрузите фото. Яндекс может подтвердить карточку звонком или СМС, держите телефон рядом.</li></ol></div>
+<div class="it"><h3>2ГИС</h3><ol class="steps"><li>2ГИС показывает организации только с адресом. Если отдельного кабинета или зала у вас нет, этот шаг можно пропустить: Яндекса и Google для онлайн-формата достаточно.</li><li>Если адрес для приёма появится: <a href="https://account.2gis.com" target="_blank" rel="noopener">account.2gis.com</a>, «Добавить организацию», те же название, рубрики, короткое описание и телефон.</li></ol></div>
+<div class="it"><h3>Google (Google Business Profile)</h3><ol class="steps"><li>Откройте <a href="https://business.google.com" target="_blank" rel="noopener">business.google.com</a>, «Добавить компанию».</li><li>Название и основная категория из блока ниже.</li><li>На вопрос про место, куда приходят клиенты, ответьте «Нет» и укажите зону обслуживания: вся Россия (работа онлайн). Google может попросить адрес для подтверждения, но на карточке его не покажет.</li><li>Телефон, сайт, полное описание, услуги и фото. Подтвердите профиль тем способом, который предложит Google (звонок, СМС, письмо или видео).</li></ol></div>
+</section>
+<section id="name"><h2>Название и рубрики</h2>
+<div class="it"><h3>Название<span class="cnt">28 знаков</span></h3><div class="tx">Регрессолог Людмила Ермакова</div><button type="button" class="cp" data-t="Регрессолог Людмила Ермакова">Скопировать</button></div>
+<div class="it"><h3>Яндекс</h3><ul class="chk"><li>Психологическая помощь</li><li>Гипнотерапия</li></ul></div>
+<div class="it"><h3>2ГИС (если появится адрес)</h3><ul class="chk"><li>Психологическая помощь</li><li>Гипнологи</li></ul></div>
+<div class="it"><h3>Google</h3><ul class="chk"><li>Гипнотерапевт (основная)</li><li>Психологическая консультация</li></ul></div>
+<p class="note">Если точно такой рубрики в списке нет, выберите самую близкую из подсказок площадки.</p></section>
+<section id="desc"><h2>Описание</h2>
+<div class="it"><h3>Короткое (до 200 знаков)<span class="cnt">152 знаков</span></h3><p class="note">Для 2ГИС, Google и полей, где мало места.</p><div class="tx">Регрессивная гипнотерапия онлайн: повторяющиеся сценарии, срывы на близких, гиперконтроль, страхи, низкая самооценка. Первый разбор ситуации бесплатный.</div><button type="button" class="cp" data-t="Регрессивная гипнотерапия онлайн: повторяющиеся сценарии, срывы на близких, гиперконтроль, страхи, низкая самооценка. Первый разбор ситуации бесплатный.">Скопировать</button></div>
+<div class="it"><h3>Полное<span class="cnt">763 знаков</span></h3><p class="note">Для поля «Описание» в Яндекс Бизнесе и Google.</p><div class="tx">Людмила Ермакова, регрессолог. Работаю онлайн, город не важен.
+
+С чем приходят: повторяющиеся сценарии в отношениях, срывы и агрессия на близких, гиперконтроль и гиперопека, страх проявления, низкая самооценка, фобии.
+
+Как идёт работа. Сначала бесплатный разбор: формулируем запрос и договариваемся, что именно вы проверите после сессии. Затем сессия в состоянии глубокого расслабления: вы остаётесь в сознании, мы вместе исследуем ранний или значимый опыт, с которым может быть связан сценарий. После сессии результат проверяете вы сами.
+
+Это не сценический гипноз и не шоу. Метод не заменяет медицинскую помощь.
+
+Сессия 10 000 ₽, работаю не менее двух сессий. Курс терапии от 70 000 ₽.
+
+Запись на бесплатный разбор: https://murzzsite.github.io/lyudmila-regress/</div><button type="button" class="cp" data-t="Людмила Ермакова, регрессолог. Работаю онлайн, город не важен.
+
+С чем приходят: повторяющиеся сценарии в отношениях, срывы и агрессия на близких, гиперконтроль и гиперопека, страх проявления, низкая самооценка, фобии.
+
+Как идёт работа. Сначала бесплатный разбор: формулируем запрос и договариваемся, что именно вы проверите после сессии. Затем сессия в состоянии глубокого расслабления: вы остаётесь в сознании, мы вместе исследуем ранний или значимый опыт, с которым может быть связан сценарий. После сессии результат проверяете вы сами.
+
+Это не сценический гипноз и не шоу. Метод не заменяет медицинскую помощь.
+
+Сессия 10 000 ₽, работаю не менее двух сессий. Курс терапии от 70 000 ₽.
+
+Запись на бесплатный разбор: https://murzzsite.github.io/lyudmila-regress/">Скопировать</button></div>
+</section>
+<section id="price"><h2>Услуги и цены</h2><div class="it"><table class="tbl">
+<tr><td>Разбор ситуации (консультация)</td><td>бесплатно</td></tr>
+<tr><td>Сессия регрессивной гипнотерапии (не менее двух)</td><td>10 000 ₽</td></tr>
+<tr><td>Курс терапии</td><td>от 70 000 ₽</td></tr>
+</table></div>
+<div class="it"><h3>Весь список одним текстом<span class="cnt">129 знаков</span></h3><p class="note">Цены с вашего сайта. Количество сессий в курсе не указываем, как вы и просили.</p><div class="tx">Разбор ситуации (консультация) - бесплатно
+Сессия регрессивной гипнотерапии (не менее двух) - 10 000 ₽
+Курс терапии - от 70 000 ₽</div><button type="button" class="cp" data-t="Разбор ситуации (консультация) - бесплатно
+Сессия регрессивной гипнотерапии (не менее двух) - 10 000 ₽
+Курс терапии - от 70 000 ₽">Скопировать</button></div>
+</section>
+<section id="posts"><h2>Первые публикации</h2><p class="note">В Яндекс Бизнесе раздел «Публикации», в Google «Добавить обновление», в 2ГИС «Новости» (если раздел доступен). Выкладывайте по одной в неделю.</p>
+<div class="it"><h3>Публикация 1. Знакомство<span class="cnt">388 знаков</span></h3><div class="tx">Здравствуйте! Меня зовут Людмила, я регрессолог и работаю с регрессивной гипнотерапией онлайн.
+
+Ко мне приходят, когда разум всё понимает, а реакция повторяется: срывы на близких, гиперконтроль, страх проявиться, один и тот же сценарий в отношениях.
+
+Первый шаг бесплатный: разбираем вашу ситуацию и решаем, подходит ли вам метод. Записаться: https://murzzsite.github.io/lyudmila-regress/</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Людмила, я регрессолог и работаю с регрессивной гипнотерапией онлайн.
+
+Ко мне приходят, когда разум всё понимает, а реакция повторяется: срывы на близких, гиперконтроль, страх проявиться, один и тот же сценарий в отношениях.
+
+Первый шаг бесплатный: разбираем вашу ситуацию и решаем, подходит ли вам метод. Записаться: https://murzzsite.github.io/lyudmila-regress/">Скопировать</button></div>
+<div class="it"><h3>Публикация 2. Это не сцена и не шоу<span class="cnt">396 знаков</span></h3><div class="tx">Многие представляют гипноз по эстрадным номерам. В регрессивной гипнотерапии всё иначе: вы остаётесь в сознании, как правило слышите и помните происходящее и можете в любой момент остановить процесс.
+
+Работа идёт с вашим запросом и в согласованных границах. Специалист здесь проводник, а не кукловод.
+
+Метод не заменяет медицинскую помощь. Подробнее: https://murzzsite.github.io/lyudmila-regress/</div><button type="button" class="cp" data-t="Многие представляют гипноз по эстрадным номерам. В регрессивной гипнотерапии всё иначе: вы остаётесь в сознании, как правило слышите и помните происходящее и можете в любой момент остановить процесс.
+
+Работа идёт с вашим запросом и в согласованных границах. Специалист здесь проводник, а не кукловод.
+
+Метод не заменяет медицинскую помощь. Подробнее: https://murzzsite.github.io/lyudmila-regress/">Скопировать</button></div>
+<div class="it"><h3>Публикация 3. Как проверить результат<span class="cnt">409 знаков</span></h3><div class="tx">Мой принцип: результат должен быть измеримым. Перед сессией мы выбираем ситуацию и вы оцениваете по шкале от 0 до 10, насколько она задевает сейчас.
+
+После сессии вы возвращаетесь к той же ситуации и сравниваете сами. Это наблюдение в своём темпе, без оценки «правильно или неправильно»: задача заметить динамику, а не сдать экзамен.
+
+Запись на бесплатный разбор: https://murzzsite.github.io/lyudmila-regress/</div><button type="button" class="cp" data-t="Мой принцип: результат должен быть измеримым. Перед сессией мы выбираем ситуацию и вы оцениваете по шкале от 0 до 10, насколько она задевает сейчас.
+
+После сессии вы возвращаетесь к той же ситуации и сравниваете сами. Это наблюдение в своём темпе, без оценки «правильно или неправильно»: задача заметить динамику, а не сдать экзамен.
+
+Запись на бесплатный разбор: https://murzzsite.github.io/lyudmila-regress/">Скопировать</button></div>
+</section>
+<section id="reviews"><h2>Ответы на отзывы</h2><p class="note">Отвечайте на каждый отзыв в течение пары дней: это видят те, кто выбирает. Перед отправкой можно добавить пару слов про конкретную ситуацию.</p><h3 style="margin-top:18px">На хорошие отзывы</h3>
+<div class="it"><h3>Вариант 1<span class="cnt">115 знаков</span></h3><div class="tx">Спасибо, что поделились! Мне очень важно, что вы почувствовали изменения и смогли сами их проверить. Берегите себя.</div><button type="button" class="cp" data-t="Спасибо, что поделились! Мне очень важно, что вы почувствовали изменения и смогли сами их проверить. Берегите себя.">Скопировать</button></div>
+<div class="it"><h3>Вариант 2<span class="cnt">125 знаков</span></h3><div class="tx">Благодарю за доверие. Чтобы прийти с таким запросом, нужна смелость, и вы её проявили. Рада, что работа принесла вам ясность.</div><button type="button" class="cp" data-t="Благодарю за доверие. Чтобы прийти с таким запросом, нужна смелость, и вы её проявили. Рада, что работа принесла вам ясность.">Скопировать</button></div>
+<div class="it"><h3>Вариант 3<span class="cnt">116 знаков</span></h3><div class="tx">Спасибо за тёплые слова. Приятно, что вам было спокойно и безопасно на сессии. Если захотите продолжить, я на связи.</div><button type="button" class="cp" data-t="Спасибо за тёплые слова. Приятно, что вам было спокойно и безопасно на сессии. Если захотите продолжить, я на связи.">Скопировать</button></div>
+<div class="it"><h3>Вариант 4<span class="cnt">121 знаков</span></h3><div class="tx">Спасибо за отзыв! Это ваша работа и ваша готовность смотреть вглубь, я только сопровождала. Пусть изменения закрепляются.</div><button type="button" class="cp" data-t="Спасибо за отзыв! Это ваша работа и ваша готовность смотреть вглубь, я только сопровождала. Пусть изменения закрепляются.">Скопировать</button></div>
+<div class="it"><h3>Вариант 5<span class="cnt">126 знаков</span></h3><div class="tx">Благодарю, что нашли время написать. Такие отзывы помогают тем, кто пока сомневается и думает, что гипноз это что-то со сцены.</div><button type="button" class="cp" data-t="Благодарю, что нашли время написать. Такие отзывы помогают тем, кто пока сомневается и думает, что гипноз это что-то со сцены.">Скопировать</button></div>
+<h3 style="margin-top:22px">На плохие отзывы</h3>
+<div class="it"><h3>Вариант 1<span class="cnt">155 знаков</span></h3><div class="tx">Здравствуйте. Мне жаль, что вы ожидали другого. Напишите мне, пожалуйста, в личные сообщения: разберём, что вас не устроило, и я подскажу, как быть дальше.</div><button type="button" class="cp" data-t="Здравствуйте. Мне жаль, что вы ожидали другого. Напишите мне, пожалуйста, в личные сообщения: разберём, что вас не устроило, и я подскажу, как быть дальше.">Скопировать</button></div>
+<div class="it"><h3>Вариант 2<span class="cnt">182 знаков</span></h3><div class="tx">Понимаю ваше разочарование. Изменения бывают постепенными, и одна сессия не всегда даёт полный результат, поэтому я работаю не менее двух сессий. Давайте обсудим вашу ситуацию лично.</div><button type="button" class="cp" data-t="Понимаю ваше разочарование. Изменения бывают постепенными, и одна сессия не всегда даёт полный результат, поэтому я работаю не менее двух сессий. Давайте обсудим вашу ситуацию лично.">Скопировать</button></div>
+<div class="it"><h3>Вариант 3<span class="cnt">110 знаков</span></h3><div class="tx">Спасибо, что написали честно. Если я долго не отвечала, это моя ошибка. Напишите ещё раз, отвечу и разберёмся.</div><button type="button" class="cp" data-t="Спасибо, что написали честно. Если я долго не отвечала, это моя ошибка. Напишите ещё раз, отвечу и разберёмся.">Скопировать</button></div>
+<div class="it"><h3>Вариант 4<span class="cnt">166 знаков</span></h3><div class="tx">Мне жаль, что метод вам не подошёл. Он подходит не всем, поэтому первый разбор у меня бесплатный: на нём можно понять это заранее. Если хотите, напишите мне, обсудим.</div><button type="button" class="cp" data-t="Мне жаль, что метод вам не подошёл. Он подходит не всем, поэтому первый разбор у меня бесплатный: на нём можно понять это заранее. Если хотите, напишите мне, обсудим.">Скопировать</button></div>
+<div class="it"><h3>Вариант 5<span class="cnt">147 знаков</span></h3><div class="tx">Здравствуйте. Я не нашла вас среди своих клиентов. Если вы были у меня на сессии, напишите, пожалуйста, в личные сообщения, обязательно разберёмся.</div><button type="button" class="cp" data-t="Здравствуйте. Я не нашла вас среди своих клиентов. Если вы были у меня на сессии, напишите, пожалуйста, в личные сообщения, обязательно разберёмся.">Скопировать</button></div>
+<p class="tip">В ответах не упоминайте, с каким запросом приходил человек: это его личная история, даже если он сам написал о ней в отзыве.</p>
+</section>
+<section id="photo"><h2>Что сфотографировать</h2><div class="it"><ul class="chk"><li>Ваш портрет, лицо хорошо видно: это будет обложка</li><li>Место, откуда вы проводите онлайн-сессии: спокойный уголок, кресло, свет</li><li>Вы за работой у ноутбука или в наушниках (без экрана с клиентом)</li><li>Диплом или сертификат об обучении гипнотерапии</li><li>Кадр из вашего видео на YouTube или обложка канала</li><li>Отзывы клиентов скриншотами, с их согласия и без имён</li></ul></div><p class="note">Лучше живые фото с телефона при дневном свете, чем картинки из интернета. Обложку ставьте самую выразительную.</p></section>
+<p class="foot"><a href="https://murzzsite.github.io/lyudmila-regress/">Вернуться на сайт</a></p></main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var t=b.getAttribute('data-t');function ok(){b.textContent='Скопировано';b.classList.add('ok');setTimeout(function(){b.textContent='Скопировать';b.classList.remove('ok')},1800)}function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='-1000px';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(x){}document.body.removeChild(a)}try{navigator.clipboard.writeText(t).then(ok,fb)}catch(x){fb()}});</script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"lyudmila-regress",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</body></html>
